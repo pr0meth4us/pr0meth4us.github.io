@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 ### Changed
+- CV: added the current role at Techo Startup Center (Nov 2025 - Present).
 - Shortened the copy on the home, projects, papers, archive and CV pages, and gave every page its own link preview text.
 - Projects: added Lexicon and Centlo screenshots, renamed Savvify to Centlo, removed outdated hosting details and the "LIVE" badges.
 - Papers: the Singapore chapter now links to the Wayback Machine copy because the RUPP link is dead.
