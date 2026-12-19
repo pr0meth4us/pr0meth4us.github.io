@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta property="og:description"
-          content="The Eternal Chronicle – A Portfolio Website of SOEUNG Phearaneron." />
+          content="SOEUNG Phearaneron builds Khmer-language NLP tools and the systems behind them." />
     <meta property="og:image" content="https://res.cloudinary.com/dktzt7yn1/image/upload/v1741585138/prometheus_cju1pn.png" />
     <title>
         
@@ -154,12 +154,12 @@
         <!-- PANEL 1: Hero Block -->
         <div class="brutalist-panel col-span-12 lg:col-span-8 p-8 flex flex-col justify-between border-b-2 border-black lg:border-r-2 lg:border-b-2">
             <div>
-                <span class="text-xs uppercase opacity-50 font-technical">Selected Works // 24</span>
+                <span class="text-xs uppercase opacity-50 font-technical">Selected Works</span>
                 <h1 class="text-5xl md:text-7xl font-bold font-academic mt-4 tracking-tight leading-none">
                     SOEUNG Phearaneron
                 </h1>
                 <p class="mt-4 text-base font-technical leading-relaxed opacity-75">
-                    I build Khmer-language NLP tools and the infrastructure behind them: a 6,702-term government terminology lexicon extracted from scanned documents with OCR, a mock-exam app that uses it, and a shared auth and payments service. Degree in International Relations; the day-to-day is engineering.
+                    I build Khmer-language NLP tools and the systems behind them: a government terminology lexicon, an exam-prep app, and a shared login and payments service. Degrees in International Relations and IT.
                 </p>
             </div>
             
@@ -182,24 +182,16 @@
         <!-- PANEL 2: Stats & ASCII Data Analysis -->
         <div class="brutalist-panel col-span-12 lg:col-span-4 p-8 flex flex-col justify-between border-b-2 border-black">
             <div>
-                <span class="text-xs uppercase opacity-50 font-technical">System Status // V01</span>
+                <span class="text-xs uppercase opacity-50 font-technical">By the numbers</span>
                 <div class="mt-6 ascii-art leading-none">
 +-------------------------+
-| METRIC      | STATUS    |
-+-------------+-----------+
-| NLP / OCR   | ACTIVE    |
-| Infra       | ACTIVE    |
-| Platform    | ONLINE    |
+| KHMER CORPUS    | COUNT |
++-----------------+-------+
+| Lexicon terms   | 6,702 |
+| Scanned sources |    22 |
+| Reports mined   |   273 |
+| Reviewer edits  | 1,601 |
 +-------------------------+
-                </div>
-                <div class="mt-6 ascii-art leading-none text-gray-500">
- 150 |       #
-     |     # #   #
- 100 |   # # # # # #
-     |   # # # # # # #
-  50 | # # # # # # # # #
-     +------------------
-       10  30  50  70  90
                 </div>
             </div>
             <div class="mt-6 text-xs border-t border-black pt-4">
@@ -227,25 +219,18 @@
             <div>
                 <span class="text-xs uppercase opacity-50 font-technical">Latest Work</span>
                 <div class="mt-4 space-y-6">
-                    <div class="border-b border-black pb-4 hover-reveal-trigger cursor-pointer"
-                         data-preview-img="https://res.cloudinary.com/dktzt7yn1/image/upload/v1741585138/prometheus_cju1pn.png"
-                         data-preview-title="KHMER TERMINOLOGY"
-                         data-preview-desc="6,702 Khmer–English government terms, extracted with OCR.">
+                    <div class="border-b border-black pb-4">
                          <div class="flex justify-between items-start">
                              <h3 class="text-2xl font-bold font-academic hover:underline">
                                  <a href="https://khmer-terminology.onrender.com" target="_blank" rel="noopener noreferrer">Khmer Official Terminology</a>
                              </h3>
-                             <span class="stamp-badge approved">LIVE</span>
                          </div>
                          <p class="mt-2 text-sm opacity-75">
-                             6,702 official Khmer–English government terms from 22 scanned sources, extracted with OCR. Searchable web app and API; dataset on Zenodo with a DOI. Sample error rate: 20% of Khmer headwords.
+                             6,702 official Khmer–English government terms, searchable. Extracted with OCR; about 1 in 5 Khmer headwords has an error.
                          </p>
                      </div>
 
-                     <div class="border-b border-black pb-4 hover-reveal-trigger cursor-pointer"
-                          data-preview-img="https://res.cloudinary.com/dktzt7yn1/image/upload/v1741585138/prometheus_cju1pn.png"
-                          data-preview-title="PROLONG"
-                          data-preview-desc="Source-grounded exam question bank built on the lexicon.">
+                     <div class="border-b border-black pb-4">
                          <div class="flex justify-between items-start">
                              <h3 class="text-2xl font-bold font-academic hover:underline">
                                  <a href="https://prolong-web.vercel.app" target="_blank" rel="noopener noreferrer">Prolong — Ministry Exam Prep</a>
@@ -253,29 +238,21 @@
                              <span class="stamp-badge approved">LIVE BETA</span>
                          </div>
                          <p class="mt-2 text-sm opacity-75">
-                             Question bank for Cambodia's ministry entrance exams. Questions are drafted only from cited source passages, verified by a second model, and published only after human review.
+                             Question bank for Cambodia's ministry entrance exams. Every question quotes its source and passes human review.
                          </p>
                      </div>
 
-                     <div class="hover-reveal-trigger cursor-pointer"
-                          data-preview-img="https://res.cloudinary.com/dktzt7yn1/image/upload/v1741585138/prometheus_cju1pn.png"
-                          data-preview-title="BIFROST"
-                          data-preview-desc="Identity, OIDC and payments for everything above.">
+                     <div>
                          <div class="flex justify-between items-start">
                              <h3 class="text-2xl font-bold font-academic hover:underline">
                                  <a href="https://github.com/pr0meth4us/bifrost" target="_blank" rel="noopener noreferrer">Bifrost</a>
                              </h3>
-                            <span class="stamp-badge approved">LIVE</span>
                         </div>
                         <p class="mt-2 text-sm opacity-75">
-                            Shared auth and payments service: OIDC, email OTP, Telegram login, Gumroad and ABA PayWay subscriptions. Used by the other apps here.
+                            Shared login, subscriptions and payments for my other apps.
                         </p>
                     </div>
                 </div>
-            </div>
-            
-            <div class="mt-8 text-xs text-right opacity-50">
-                Hover project names for quick previews.
             </div>
         </div>
 
@@ -284,7 +261,7 @@
 
 <footer class="py-12 border-t-2 border-black bg-white font-technical mt-auto">
     <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-sm text-black">
-        <span>© 2025 Prometheus</span>
+        <span>© 2026 Prometheus</span>
         <div class="flex items-center space-x-4 mt-4 md:mt-0">
             <a href="https://github.com/pr0meth4us" target="_blank" rel="noopener noreferrer" class="hover:underline font-bold">
                 GitHub
@@ -368,46 +345,6 @@
     </div>
 </div>
 
-<!-- Floating Hover Card Reveal Element -->
-<div id="floating-hover-card" style="position: fixed; pointer-events: none; z-index: 1000; display: none; background: #000; padding: 10px; border: 1px solid #fff; width: 200px;">
-    <img id="hover-card-img" src="" alt="Preview" class="w-full h-32 object-cover border border-white grayscale mb-2">
-    <div id="hover-card-title" class="font-bold text-white uppercase tracking-wider" style="font-size: 0.7rem;"></div>
-    <div id="hover-card-desc" class="text-gray-400 mt-1" style="font-size: 0.65rem;"></div>
-</div>
-
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-    const card = document.getElementById('floating-hover-card');
-    const cardImg = document.getElementById('hover-card-img');
-    const cardTitle = document.getElementById('hover-card-title');
-    const cardDesc = document.getElementById('hover-card-desc');
-    const triggers = document.querySelectorAll('.hover-reveal-trigger');
-
-    triggers.forEach(trigger => {
-        trigger.addEventListener('mouseenter', (e) => {
-            const img = trigger.getAttribute('data-preview-img');
-            const title = trigger.getAttribute('data-preview-title');
-            const desc = trigger.getAttribute('data-preview-desc');
-
-            cardImg.src = img;
-            cardTitle.textContent = title;
-            cardDesc.textContent = desc;
-            card.style.display = 'block';
-        });
-
-        trigger.addEventListener('mousemove', (e) => {
-            // Position the floating card next to the cursor
-            card.style.left = e.clientX + 15 + 'px';
-            card.style.top = e.clientY + 15 + 'px';
-        });
-
-        trigger.addEventListener('mouseleave', () => {
-            card.style.display = 'none';
-        });
-    });
-});
-</script>
-
 </div> <!-- End portfolio-container -->
 
 <div id="employed-container" class="hidden terminal-container py-8 antialiased">
@@ -478,7 +415,7 @@ document.addEventListener('DOMContentLoaded', () => {
         function showContactInfo() {
             const contactContent = document.createElement('div');
             contactContent.className = 'mt-4';
-            contactContent.innerHTML = \`
+            contactContent.innerHTML = `
                 <ul class="space-y-2">
                     <li><span class="opacity-75 w-24 inline-block">email:</span> <a href="mailto:phearaneron.soeung@gmail.com">phearaneron.soeung@gmail.com</a></li>
                     <li><span class="opacity-75 w-24 inline-block">phone:</span> <a href="tel:+855962021314">+855 962021314</a></li>
@@ -488,7 +425,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <li><span class="opacity-75 w-24 inline-block">facebook:</span> <a href="https://www.facebook.com/niron.soeung" target="_blank" rel="noopener noreferrer">Soeung Phearaneron</a></li>
                 </ul>
                 <p class="pt-6 opacity-50 text-sm">// This page will self-destruct when my employment status changes. Or maybe not.</p>
-            \`;
+            `;
             terminalBody.appendChild(contactContent);
         }
 

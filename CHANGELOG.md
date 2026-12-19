@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 ### Changed
+- Shortened the copy on the home, projects, papers, archive and CV pages, and gave every page its own link preview text.
+- Projects: added Lexicon and Centlo screenshots, renamed Savvify to Centlo, removed outdated hosting details and the "LIVE" badges.
+- Papers: the Singapore chapter now links to the Wayback Machine copy because the RUPP link is dead.
+- Fixed the misspelled name in page titles, the footer year, and a script syntax error on the home page.
 - Added cache buster (`?v=2`) to `config.js` script tag across all HTML files to ensure clients fetch the latest `isEmployed` mode setting.
 - Deactivated `isEmployed` mode in `assets/js/config.js` to deploy the portfolio mode.
 
